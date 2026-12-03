@@ -10,7 +10,7 @@ toc:
 ---
 
 <ul class="project-badges" aria-label="Project status">
-  <li class="project-badge-muted">Software Engineer �� May 2026�CPresent</li>
+  <li class="project-badge-muted">Software Engineer · May 2026–Present</li>
   <li>Full-Stack &amp; Agentic AI</li>
 </ul>
 
@@ -19,24 +19,24 @@ toc:
 At American Best Life Inc., I owned development from the initial implementation through AWS deployment of a full-stack AI wellness platform. It connects conversational assessments, visual label extraction, and evidence-grounded recommendations with persistent user profiles.
 
 **Role:** Software Engineer | Full-Stack & Agentic AI.<br>
-**Dates:** May 2026�CPresent.<br>
+**Dates:** May 2026–Present.<br>
 **Location:** Irvine, CA (Remote).
 
 <div class="project-metrics">
   <div class="project-metric">
     <p class="project-metric-label">1,000-participant A/B test</p>
-    <p class="project-metric-value">43% �� 78%</p>
+    <p class="project-metric-value">43% → 78%</p>
     <p class="project-metric-delta">completion rate</p>
   </div>
   <div class="project-metric">
-    <p class="project-metric-label">Constraint validity �� 320 pilot recommendations</p>
+    <p class="project-metric-label">Constraint validity · 320 pilot recommendations</p>
     <p class="project-metric-value">95%</p>
     <p class="project-metric-delta">vs. stateless LLM baseline</p>
   </div>
   <div class="project-metric">
     <p class="project-metric-label">End-to-end P95 latency</p>
     <p class="project-metric-value">27% lower</p>
-    <p class="project-metric-delta">66 s �� 48 s</p>
+    <p class="project-metric-delta">66 s → 48 s</p>
   </div>
 </div>
 
@@ -64,7 +64,7 @@ A **1,000-participant A/B test** measured completion rate and average completion
 
 | Measure                 | Result        |
 | ----------------------- | ------------- |
-| Completion rate         | **43% �� 78%** |
+| Completion rate         | **43% → 78%** |
 | Average completion time | **45% lower** |
 
 ## Agent evaluation
@@ -75,7 +75,7 @@ I benchmarked the stateful agent against a **stateless LLM baseline on 320 pilot
 | ---------------------------------- | ------------------------------- |
 | Constraint validity                | **95%**                         |
 | Expert approval                    | **88%**                         |
-| End-to-end P95 latency             | **27% lower (66 s �� 48 s)**     |
+| End-to-end P95 latency             | **27% lower (66 s → 48 s)**     |
 | Inference cost per successful task | **35% lower than the baseline** |
 
 These agent results describe the pilot recommendation evaluation. The participant A/B test above measures the platform's completion outcomes.
@@ -95,4 +95,4 @@ These agent results describe the pilot recommendation evaluation. The participan
   <li>RAG</li>
 </ul>
 
-[Experience]({{ '/experience/' | relative_url }}) �� [All projects]({{ '/projects/' | relative_url }})
+[Experience]({{ '/experience/' | relative_url }}) · [All projects]({{ '/projects/' | relative_url }})

@@ -10,7 +10,7 @@ toc:
 ---
 
 <ul class="project-badges" aria-label="Project status">
-  <li class="project-badge-muted">Under review �� CVPR 2027</li>
+  <li class="project-badge-muted">Under review · CVPR 2027</li>
   <li>First author</li>
   <li>Active learning</li>
 </ul>
@@ -86,4 +86,4 @@ I led the research as first author at USC under the supervision of [Prof. Ruisha
   <li>Linux/Slurm experiment pipelines</li>
 </ul>
 
-[View manuscript listing]({{ '/publications/' | relative_url }}) �� [All projects]({{ '/projects/' | relative_url }})
+[View manuscript listing]({{ '/publications/' | relative_url }}) · [All projects]({{ '/projects/' | relative_url }})

@@ -13,7 +13,7 @@ My work combines AI research, evaluation, and the engineering needed to put inte
 
 <article class="xp-entry xp-current" markdown="1">
 <div class="xp-meta" markdown="0">
-  <p class="xp-date">May 2026�CPresent</p>
+  <p class="xp-date">May 2026–Present</p>
   <p class="xp-place">Irvine, CA (Remote)</p>
 </div>
 <div class="xp-body" markdown="1">
@@ -35,7 +35,7 @@ Software Engineer \| Full-Stack & Agentic AI
 
 <article class="xp-entry" markdown="1">
 <div class="xp-meta" markdown="0">
-  <p class="xp-date">May 2025�COctober 2026</p>
+  <p class="xp-date">May 2025–October 2026</p>
   <p class="xp-place">Los Angeles, CA</p>
 </div>
 <div class="xp-body" markdown="1">
@@ -60,7 +60,7 @@ Advisor: [Prof. Ruishan Liu](https://viterbi-web.usc.edu/~ruishanl/)
 
 <article class="xp-entry" markdown="1">
 <div class="xp-meta" markdown="0">
-  <p class="xp-date">May 2025�CSeptember 2025</p>
+  <p class="xp-date">May 2025–September 2025</p>
   <p class="xp-place">Los Angeles, CA</p>
 </div>
 <div class="xp-body" markdown="1">
@@ -81,7 +81,7 @@ AI Engineer Intern \| ML Data Pipelines & Evaluation
 
 <article class="xp-entry" markdown="1">
 <div class="xp-meta" markdown="0">
-  <p class="xp-date">September 2024�CMay 2025</p>
+  <p class="xp-date">September 2024–May 2025</p>
   <p class="xp-place">Los Angeles, CA</p>
 </div>
 <div class="xp-body" markdown="1">
@@ -98,7 +98,7 @@ Advisor: [Prof. Ruishan Liu](https://viterbi-web.usc.edu/~ruishanl/)
 - Built reproducible **multi-GPU PyTorch/CUDA pipelines with Slurm**, automated multi-budget experiments, and evaluated TAVO across BraTS 2021, MAMA-MIA, and OfficeHome.
 - **TAVO: accepted to WACV 2027 (co-first author). TAC: under review at CVPR 2027 (first author).**
 
-[TAVO]({{ '/projects/tavo/' | relative_url }}) �� [TAC]({{ '/projects/tac/' | relative_url }})
+[TAVO]({{ '/projects/tavo/' | relative_url }}) · [TAC]({{ '/projects/tac/' | relative_url }})
 {: .xp-links}
 
 </div>
@@ -106,7 +106,7 @@ Advisor: [Prof. Ruishan Liu](https://viterbi-web.usc.edu/~ruishanl/)
 
 <article class="xp-entry" markdown="1">
 <div class="xp-meta" markdown="0">
-  <p class="xp-date">May 2024�CSeptember 2024</p>
+  <p class="xp-date">May 2024–September 2024</p>
   <p class="xp-place">Beijing &amp; Shenzhen, China</p>
 </div>
 <div class="xp-body" markdown="1">
@@ -117,7 +117,7 @@ Research Engineer Intern \| Distributed Systems & Cloud Infrastructure
 {: .xp-role}
 
 - Integrated network and erasure-coding components into the NCDSS distributed-storage system and validated **K=4, M=2 erasure-coded storage across a 60-node Linux environment**.
-- Built **50+ client-I/O correctness scenarios** covering encoding, decoding, repair, update, file I/O, and recovery under simulated failures across **2KB�C1GB workloads**.
+- Built **50+ client-I/O correctness scenarios** covering encoding, decoding, repair, update, file I/O, and recovery under simulated failures across **2KB–1GB workloads**.
 - Benchmarked **eight baselines across 48 paired tests**, improving encoding throughput by **81.5%**, upload throughput by **22%**, and recovery latency by **12%**.
 
 [Project details]({{ '/projects/xiaomi-storage/' | relative_url }})
@@ -134,16 +134,16 @@ Research Engineer Intern \| Distributed Systems & Cloud Infrastructure
 
 <div class="xp-edu-card" markdown="1">
 
-**University of Southern California** �� Los Angeles, CA<br>
-M.S. in Computer Science, Artificial Intelligence Track �� January 2024�CMay 2026<br>
+**University of Southern California** · Los Angeles, CA<br>
+M.S. in Computer Science, Artificial Intelligence Track · January 2024–May 2026<br>
 GPA: **3.71 / 4.00**
 
 </div>
 
 <div class="xp-edu-card" markdown="1">
 
-**South China Normal University** �� Guangzhou, China<br>
-B.E. in Software Engineering �� September 2019�CJuly 2023<br>
+**South China Normal University** · Guangzhou, China<br>
+B.E. in Software Engineering · September 2019–July 2023<br>
 GPA: **3.87 / 4.00**
 
 </div>

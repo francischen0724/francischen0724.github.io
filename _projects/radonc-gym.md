@@ -11,7 +11,7 @@ toc:
 
 <ul class="project-badges" aria-label="Project status">
   <li>WACV 2027</li>
-  <li>Research lead �� co-first author</li>
+  <li>Research lead · co-first author</li>
   <li>Agentic AI</li>
 </ul>
 

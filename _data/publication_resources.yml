@@ -25,6 +25,8 @@ coupledDataCuration2026:
 
 smarterMedicine:
   pdf: /assets/pdf/manuscripts/ai-radiation-medicine-chapter.pdf
+hou2022stroke:
+  pdf: /assets/pdf/JIFS_2022_Stroke.pdf
 
 americanBestLife:
   code: https://github.com/francischen0724/personalized-supplement

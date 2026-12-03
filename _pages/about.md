@@ -4,7 +4,7 @@ title: about
 permalink: /
 subtitle: >-
   <span style="display: block; font-size: 1.25rem; font-weight: 500; margin-bottom: 0.35rem;">ML Researcher &amp; Engineer</span>
-  <span style="display: block;">USC M.S. in Computer Science (AI) �� Los Angeles, CA �� Open to Relocate</span>
+  <span style="display: block;">USC M.S. in Computer Science (AI) · Los Angeles, CA · Open to Relocate</span>
 
 profile: false
 selected_papers: true
@@ -66,7 +66,7 @@ Previously, I applied data-curation ideas to speech ML pipelines at [**2 Cube Gl
 <section class="home-projects" aria-labelledby="selected-projects">
   <div class="home-section-head">
     <h2 id="selected-projects">Selected Projects</h2>
-    <a href="{{ '/projects/' | relative_url }}">All projects ��</a>
+    <a href="{{ '/projects/' | relative_url }}">All projects →</a>
   </div>
   <div class="project-grid">
     <article class="project-card">
@@ -88,7 +88,7 @@ Previously, I applied data-curation ideas to speech ML pipelines at [**2 Cube Gl
       </p>
     </article>
     <article class="project-card">
-      <span class="card-badge card-badge-muted">Under review �� CVPR 2027</span>
+      <span class="card-badge card-badge-muted">Under review · CVPR 2027</span>
       <h3><a href="{{ '/projects/tac/' | relative_url }}">TAC</a></h3>
       <p class="project-card-tag">Label and source selection</p>
       <p class="project-card-metric"><strong>+1.5</strong> Dice points over the strongest baseline at a 12% source-data budget</p>

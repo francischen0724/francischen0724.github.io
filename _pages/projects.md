@@ -16,11 +16,11 @@ I build AI platforms and study how intelligent systems should allocate training 
   <div class="project-grid">
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Software Engineer �� May 2026�CPresent</span>
+      <span class="card-badge card-badge-muted">Software Engineer · May 2026–Present</span>
       </div>
       <h3><a href="{{ '/projects/eguoo-wellness/' | relative_url }}">American Best Life Inc.</a></h3>
       <p class="project-card-tag">End-to-end development of an AI wellness platform, evaluated through a participant A/B test and pilot agent recommendations.</p>
-      <p class="project-card-metric"><strong>43% �� 78%</strong> completion rate in a 1,000-participant A/B test</p>
+      <p class="project-card-metric"><strong>43% → 78%</strong> completion rate in a 1,000-participant A/B test</p>
       <p class="project-card-links">
         <a href="{{ '/projects/eguoo-wellness/' | relative_url }}">Details</a>
         {% include resource_links.liquid key="americanBestLife" class="resource-link" %}
@@ -28,9 +28,9 @@ I build AI platforms and study how intelligent systems should allocate training 
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">AI Engineer Intern �� May�CSeptember 2025</span>
+      <span class="card-badge card-badge-muted">AI Engineer Intern · May–September 2025</span>
       </div>
-      <h3><a href="{{ '/projects/2-cube-speech-ai/' | relative_url }}">Speech AI &amp; Data Pipelines �� 2 Cube Global</a></h3>
+      <h3><a href="{{ '/projects/2-cube-speech-ai/' | relative_url }}">Speech AI &amp; Data Pipelines — 2 Cube Global</a></h3>
       <p class="project-card-tag">Curating domain speech data and evaluating adaptation versus zero-shot synthesis for multilingual supply-chain applications.</p>
       <p class="project-card-metric"><strong>45K</strong> aligned utterances from 80+ hours of speech, with 16% misaligned samples filtered</p>
       <p class="project-card-links">
@@ -39,9 +39,9 @@ I build AI platforms and study how intelligent systems should allocate training 
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Research Engineer Intern �� May�CSeptember 2024</span>
+      <span class="card-badge card-badge-muted">Research Engineer Intern · May–September 2024</span>
       </div>
-      <h3><a href="{{ '/projects/xiaomi-storage/' | relative_url }}">Distributed Storage Systems �� Xiaomi</a></h3>
+      <h3><a href="{{ '/projects/xiaomi-storage/' | relative_url }}">Distributed Storage Systems — Xiaomi</a></h3>
       <p class="project-card-tag">Integrating erasure-coded storage, validating correctness and recovery, and tracing performance from coding libraries to file I/O.</p>
       <p class="project-card-metric"><strong>+81.5%</strong> encoding throughput across a 60-node Linux environment</p>
       <p class="project-card-links">
@@ -57,7 +57,7 @@ I build AI platforms and study how intelligent systems should allocate training 
     <article class="project-card">
       <div class="card-badges">
       <span class="card-badge">WACV 2027</span>
-      <span class="card-badge card-badge-muted">Research lead �� co-first author</span>
+      <span class="card-badge card-badge-muted">Research lead · co-first author</span>
       </div>
       <h3><a href="{{ '/projects/radonc-gym/' | relative_url }}">RadOncGym</a></h3>
       <p class="project-card-tag">Studying how agents allocate expensive evaluations under a fixed computation budget.</p>
@@ -82,7 +82,7 @@ I build AI platforms and study how intelligent systems should allocate training 
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Under review �� CVPR 2027</span>
+      <span class="card-badge card-badge-muted">Under review · CVPR 2027</span>
       <span class="card-badge card-badge-muted">First author</span>
       </div>
       <h3><a href="{{ '/projects/tac/' | relative_url }}">TAC</a></h3>
@@ -105,7 +105,7 @@ I build AI platforms and study how intelligent systems should allocate training 
       </div>
       <h3><a href="{{ '/projects/vlm-distillation/' | relative_url }}">VLM Distillation</a></h3>
       <p class="project-card-tag">Transferring structured visual reasoning from an 11B teacher to a 2B student.</p>
-      <p class="project-card-metric"><strong>+7.34 pts</strong> ScienceQA accuracy over the base student (46.20% �� 53.54%)</p>
+      <p class="project-card-metric"><strong>+7.34 pts</strong> ScienceQA accuracy over the base student (46.20% → 53.54%)</p>
       <p class="project-card-links">
         <a href="{{ '/projects/vlm-distillation/' | relative_url }}">Details</a>
         {% include resource_links.liquid key="svrd" class="resource-link" %}
@@ -113,7 +113,7 @@ I build AI platforms and study how intelligent systems should allocate training 
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Co-leader �� January�CMay 2025</span>
+      <span class="card-badge card-badge-muted">Co-leader · January–May 2025</span>
       </div>
       <h3><a href="{{ '/projects/zero-waste-fashion/' | relative_url }}">ZeroWasteFashionAI</a></h3>
       <p class="project-card-tag">A sketch-to-garment prototype combining computer vision, multimodal understanding, and pattern-layout optimization.</p>

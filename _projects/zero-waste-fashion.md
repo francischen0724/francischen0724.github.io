@@ -10,7 +10,7 @@ toc:
 ---
 
 <ul class="project-badges" aria-label="Project status">
-  <li class="project-badge-muted">Co-leader �� January-May 2025</li>
+  <li class="project-badge-muted">Co-leader · January-May 2025</li>
   <li>Computer vision</li>
 </ul>
 
@@ -30,7 +30,7 @@ I co-led a student project exploring an AI-assisted sketch-to-garment workflow. 
   </div>
   <div class="project-metric">
     <p class="project-metric-label">Reusable share of leftover area</p>
-    <p class="project-metric-value">71.79% �� 84.21%</p>
+    <p class="project-metric-value">71.79% → 84.21%</p>
   </div>
   <div class="project-metric">
     <p class="project-metric-label">Processing time</p>
@@ -62,7 +62,7 @@ For the **10-piece bin-packing example** shown in the team presentation, the rep
 | Measure                         |  Reported result |
 | ------------------------------- | ---------------: |
 | Net fabric consumption          | 29.97% reduction |
-| Reusable share of leftover area |  71.79% �� 84.21% |
+| Reusable share of leftover area |  71.79% → 84.21% |
 | Processing time                 |     5.41 seconds |
 
 Net fabric consumption subtracts reusable offcuts from the layout area. The implementation estimates reusable offcuts as sufficiently large empty rectangles, so the metric captures both compact placement and recoverable material. These measurements describe the demonstrated prototype layout; they are not averages across a garment dataset or measurements from manufacturing.

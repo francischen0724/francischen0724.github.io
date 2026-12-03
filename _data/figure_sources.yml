@@ -1,4 +1,9 @@
 # Crops are PDF coordinates in points: left, top, right, bottom.
+jifs.png:
+  pdf: /assets/pdf/JIFS_2022_Stroke.pdf
+  page: 4
+  figure: Figure 3
+  crop: [283, 71, 496, 264]
 data4vfm.png:
   pdf: /assets/pdf/Data4VFM_TAC.pdf
   page: 2

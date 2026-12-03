@@ -6,7 +6,7 @@ overrides:
     gem_version: 1.0.11
     upstream_path: assets/css/main.scss
     upstream_sha256: 437c6c911c596391413e435dc0ea7095e682e85c572c1fd3fff69f9597455b3e
-    local_sha256: 560360588189d62241d3f72653950139bb7fdbbe87293cf1d03f117454c8b552
+    local_sha256: 273f3ff786232efcc096d8cb6faa16ccb5c19ea00f32c129cf340fe8b18abf8e
     acknowledged_at: "2026-12-02"
   _layouts/bib.liquid:
     owner: al_folio_core
