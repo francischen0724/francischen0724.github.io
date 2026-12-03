@@ -3,7 +3,7 @@
 ---
 @charset "utf-8";
 
-/* Built-in Sass modules you’ll likely use across partials */
+/* Built-in Sass modules you��ll likely use across partials */
 @use "sass:math";
 @use "sass:string";
 
@@ -13,7 +13,7 @@
   $max-content-width: {{ site.max_width | default:  "930px" }}
 );
 
-/* Your project partials — convert these files to `@use "variables";`
+/* Your project partials �� convert these files to `@use "variables";`
    (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
 @use "themes";
 @use "layout";
@@ -541,7 +541,7 @@ footer[role="contentinfo"] .container {
 
   a::after {
     margin-left: 0.3rem;
-    content: "→";
+    content: "��";
   }
 }
 
@@ -691,8 +691,12 @@ footer[role="contentinfo"] .container {
       content: "\f1c1";
     }
 
-    a[href*="github.com"] {
+    a[href*="arxiv.org/abs/"] {
       order: 3;
+    }
+
+    a[href*="github.com"] {
+      order: 4;
     }
 
     a[href*="github.com"]::before {
@@ -702,19 +706,13 @@ footer[role="contentinfo"] .container {
     }
 
     a[href*="doi.org"] {
-      order: 4;
+      order: 5;
     }
 
     a[href*="doi.org"]::before {
       content: "\f0c1";
     }
 
-    // Placeholders, greyed out until the real files and repositories are added.
-    a[href$="JIFS_2022_Stroke_Recognition.pdf"] {
-      opacity: 0.4;
-      cursor: not-allowed;
-      pointer-events: none;
-    }
   }
 }
 
@@ -724,15 +722,6 @@ footer[role="contentinfo"] .container {
   display: none;
 }
 
-.publications #chen2026tac .links,
-.publications #coupledDataCuration2026 .links {
-  a.bibtex,
-  a[href*="github.com"] {
-    opacity: 0.4;
-    cursor: not-allowed;
-    pointer-events: none;
-  }
-}
 
 .pub-manuscripts-section {
   margin-top: 2.5rem;

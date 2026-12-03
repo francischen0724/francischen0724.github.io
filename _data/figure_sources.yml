@@ -1,0 +1,26 @@
+# Crops are PDF coordinates in points: left, top, right, bottom.
+data4vfm.png:
+  pdf: /assets/pdf/Data4VFM_TAC.pdf
+  page: 2
+  figure: Figure 1
+  crop: [58, 72, 554, 184]
+book-chapter.png:
+  pdf: /assets/pdf/manuscripts/ai-radiation-medicine-chapter.pdf
+  page: 9
+  figure: Figure 6
+  crop: [145, 104, 478, 391]
+svrd.png:
+  pdf: /assets/pdf/manuscripts/svrd.pdf
+  page: 4
+  figure: Figure 2
+  crop: [91, 84, 503, 245]
+compact-vit.png:
+  pdf: /assets/pdf/manuscripts/compact-vision-transformer.pdf
+  page: 2
+  figure: Figure 1
+  crop: [108, 485, 505, 623]
+zero-waste-fashion.png:
+  pdf: /assets/pdf/manuscripts/fashion-production-midterm.pdf
+  page: 6
+  figure: Figure 3
+  crop: [96, 72, 502, 187]

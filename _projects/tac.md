@@ -10,7 +10,7 @@ toc:
 ---
 
 <ul class="project-badges" aria-label="Project status">
-  <li class="project-badge-muted">Under review · CVPR 2027</li>
+  <li class="project-badge-muted">Under review �� CVPR 2027</li>
   <li>First author</li>
   <li>Active learning</li>
 </ul>
@@ -18,30 +18,25 @@ toc:
 TAC uses acquired target masks to guide source selection and supervise segmentation.
 
 <div class="portfolio-actions">
-  <a class="portfolio-action portfolio-action-primary" href="{{ '/assets/pdf/TAC_Preprint.pdf' | relative_url }}">TAC preprint (PDF)</a>
-  <a class="portfolio-action" href="{{ '/assets/pdf/Data4VFM_TAC.pdf' | relative_url }}">Data4VFM PDF</a>
+  {% include resource_links.liquid key="chen2026tac" class="portfolio-action" primary_pdf=true %}
 </div>
 
 ## Key results {#results}
 
-Final training used **10 acquired target masks** and **150 selected source cases**.
+At a **12% source-data budget**, TAC exceeded the strongest baseline and full-source training by **1.5 and 4.1 Dice points**, respectively.
 
 <div class="project-metrics">
   <div class="project-metric">
-    <p class="project-metric-label">BraTS 2021 · macro Dice</p>
-    <p class="project-metric-value">77.3%</p>
-    <p class="project-metric-delta">+1.8 points</p>
+    <p class="project-metric-label">Strongest baseline</p>
+    <p class="project-metric-value">+1.5</p>
+    <p class="project-metric-delta">Dice points</p>
   </div>
   <div class="project-metric">
-    <p class="project-metric-label">MAMA-MIA · foreground Dice</p>
-    <p class="project-metric-value">68.4%</p>
-    <p class="project-metric-delta">+1.9 points</p>
+    <p class="project-metric-label">Full-source training</p>
+    <p class="project-metric-value">+4.1</p>
+    <p class="project-metric-delta">Dice points</p>
   </div>
 </div>
-
-Scores are averaged over four held-out targets per benchmark. Gains are over CLUE + ORIENT on BraTS 2021 and MADA on MAMA-MIA, the strongest matched-budget baselines.
-
-At the same source budget with only two target masks, TAC falls below the strongest comparator on both benchmarks. Target validation annotations are used separately for checkpoint selection.
 
 TAC is under review at CVPR 2027. The companion manuscript was submitted to the Data4VFM Workshop at WACV 2027.
 
@@ -66,7 +61,11 @@ TAC uses predictions from a full-source warm-up checkpoint to select target case
 
 ## Coupled data curation
 
-_What to Label, What to Train On: Coupled Data Curation for Cross-Domain Medical Segmentation_ is a companion manuscript submitted to the Data4VFM Workshop at WACV 2027. It examines how target acquisition and source selection interact. On BraTS 2021 at the same 10-target and 150-source budgets, replacing random acquisition with TAC acquisition lowers mean Dice by 0.61 points with random source selection and raises it by 2.20 points with TAC source selection.
+<div class="portfolio-actions">
+  {% include resource_links.liquid key="coupledDataCuration2026" class="portfolio-action" %}
+</div>
+
+_What to Label, What to Train On: Coupled Data Curation for Cross-Domain Medical Segmentation_ is a companion manuscript submitted to the Data4VFM Workshop at WACV 2027. It examines how target acquisition and source selection interact.
 
 ## My contribution
 
@@ -87,4 +86,4 @@ I led the research as first author at USC under the supervision of [Prof. Ruisha
   <li>Linux/Slurm experiment pipelines</li>
 </ul>
 
-[View manuscript listing]({{ '/publications/' | relative_url }}) · [All projects]({{ '/projects/' | relative_url }})
+[View manuscript listing]({{ '/publications/' | relative_url }}) �� [All projects]({{ '/projects/' | relative_url }})

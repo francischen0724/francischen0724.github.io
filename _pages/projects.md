@@ -16,20 +16,21 @@ I build AI platforms and study how intelligent systems should allocate training 
   <div class="project-grid">
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Software Engineer · May 2026–Present</span>
+      <span class="card-badge card-badge-muted">Software Engineer �� May 2026�CPresent</span>
       </div>
       <h3><a href="{{ '/projects/eguoo-wellness/' | relative_url }}">American Best Life Inc.</a></h3>
       <p class="project-card-tag">End-to-end development of an AI wellness platform, evaluated through a participant A/B test and pilot agent recommendations.</p>
-      <p class="project-card-metric"><strong>43% → 78%</strong> completion rate in a 1,000-participant A/B test</p>
+      <p class="project-card-metric"><strong>43% �� 78%</strong> completion rate in a 1,000-participant A/B test</p>
       <p class="project-card-links">
         <a href="{{ '/projects/eguoo-wellness/' | relative_url }}">Details</a>
+        {% include resource_links.liquid key="americanBestLife" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">AI Engineer Intern · May–September 2025</span>
+      <span class="card-badge card-badge-muted">AI Engineer Intern �� May�CSeptember 2025</span>
       </div>
-      <h3><a href="{{ '/projects/2-cube-speech-ai/' | relative_url }}">Speech AI &amp; Data Pipelines — 2 Cube Global</a></h3>
+      <h3><a href="{{ '/projects/2-cube-speech-ai/' | relative_url }}">Speech AI &amp; Data Pipelines �� 2 Cube Global</a></h3>
       <p class="project-card-tag">Curating domain speech data and evaluating adaptation versus zero-shot synthesis for multilingual supply-chain applications.</p>
       <p class="project-card-metric"><strong>45K</strong> aligned utterances from 80+ hours of speech, with 16% misaligned samples filtered</p>
       <p class="project-card-links">
@@ -38,9 +39,9 @@ I build AI platforms and study how intelligent systems should allocate training 
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Research Engineer Intern · May–September 2024</span>
+      <span class="card-badge card-badge-muted">Research Engineer Intern �� May�CSeptember 2024</span>
       </div>
-      <h3><a href="{{ '/projects/xiaomi-storage/' | relative_url }}">Distributed Storage Systems — Xiaomi</a></h3>
+      <h3><a href="{{ '/projects/xiaomi-storage/' | relative_url }}">Distributed Storage Systems �� Xiaomi</a></h3>
       <p class="project-card-tag">Integrating erasure-coded storage, validating correctness and recovery, and tracing performance from coding libraries to file I/O.</p>
       <p class="project-card-metric"><strong>+81.5%</strong> encoding throughput across a 60-node Linux environment</p>
       <p class="project-card-links">
@@ -56,15 +57,14 @@ I build AI platforms and study how intelligent systems should allocate training 
     <article class="project-card">
       <div class="card-badges">
       <span class="card-badge">WACV 2027</span>
-      <span class="card-badge card-badge-muted">Research lead · co-first author</span>
+      <span class="card-badge card-badge-muted">Research lead �� co-first author</span>
       </div>
       <h3><a href="{{ '/projects/radonc-gym/' | relative_url }}">RadOncGym</a></h3>
       <p class="project-card-tag">Studying how agents allocate expensive evaluations under a fixed computation budget.</p>
-      <p class="project-card-metric"><strong>75.0–77.6%</strong> lower normalized runtime than 16-solve baselines, at a three-solve budget</p>
+      <p class="project-card-metric"><strong>81%</strong> fewer full evaluations while retaining 95% of objective gains</p>
       <p class="project-card-links">
         <a href="{{ '/projects/radonc-gym/' | relative_url }}">Details</a>
-        <a href="{{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}">PDF</a>
-        <a href="https://github.com/miaot-usc/RadOncGym" target="_blank" rel="noopener">Code</a>
+        {% include resource_links.liquid key="chen2026radoncgym" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
@@ -74,24 +74,23 @@ I build AI platforms and study how intelligent systems should allocate training 
       </div>
       <h3><a href="{{ '/projects/tavo/' | relative_url }}">TAVO</a></h3>
       <p class="project-card-tag">Learning which training examples are useful for a target domain under a fixed data budget.</p>
-      <p class="project-card-metric"><strong>+1.0 / +1.9</strong> Dice points over the strongest fixed selector on BraTS 2021 / MAMA-MIA</p>
+      <p class="project-card-metric"><strong>+1.9 / +2.2</strong> Dice points over fixed-selector / domain-adaptation baselines at a 12% source-data budget</p>
       <p class="project-card-links">
         <a href="{{ '/projects/tavo/' | relative_url }}">Details</a>
-        <a href="{{ '/assets/pdf/TAVO_WACV_2027_Camera_Ready.pdf' | relative_url }}">PDF</a>
-        <a href="https://github.com/francischen0724/TAVO" target="_blank" rel="noopener">Code</a>
+        {% include resource_links.liquid key="chen2026tavo" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Under review · CVPR 2027</span>
+      <span class="card-badge card-badge-muted">Under review �� CVPR 2027</span>
       <span class="card-badge card-badge-muted">First author</span>
       </div>
       <h3><a href="{{ '/projects/tac/' | relative_url }}">TAC</a></h3>
       <p class="project-card-tag">Target-Anchored Coverage for cross-center medical image segmentation.</p>
-      <p class="project-card-metric"><strong>+1.8 / +1.9</strong> Dice points over the strongest matched-budget baselines on BraTS 2021 / MAMA-MIA</p>
+      <p class="project-card-metric"><strong>+1.5 / +4.1</strong> Dice points over the strongest baseline / full-source training at a 12% source-data budget</p>
       <p class="project-card-links">
         <a href="{{ '/projects/tac/' | relative_url }}">Details</a>
-        <a href="{{ '/assets/pdf/TAC_Preprint.pdf' | relative_url }}">PDF</a>
+        {% include resource_links.liquid key="chen2026tac" class="resource-link" %}
       </p>
     </article>
   </div>
@@ -106,20 +105,22 @@ I build AI platforms and study how intelligent systems should allocate training 
       </div>
       <h3><a href="{{ '/projects/vlm-distillation/' | relative_url }}">VLM Distillation</a></h3>
       <p class="project-card-tag">Transferring structured visual reasoning from an 11B teacher to a 2B student.</p>
-      <p class="project-card-metric"><strong>+7.34 pts</strong> ScienceQA accuracy over the base student (46.20% → 53.54%)</p>
+      <p class="project-card-metric"><strong>+7.34 pts</strong> ScienceQA accuracy over the base student (46.20% �� 53.54%)</p>
       <p class="project-card-links">
         <a href="{{ '/projects/vlm-distillation/' | relative_url }}">Details</a>
+        {% include resource_links.liquid key="svrd" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
       <div class="card-badges">
-      <span class="card-badge card-badge-muted">Co-leader · January–May 2025</span>
+      <span class="card-badge card-badge-muted">Co-leader �� January�CMay 2025</span>
       </div>
       <h3><a href="{{ '/projects/zero-waste-fashion/' | relative_url }}">ZeroWasteFashionAI</a></h3>
       <p class="project-card-tag">A sketch-to-garment prototype combining computer vision, multimodal understanding, and pattern-layout optimization.</p>
       <p class="project-card-metric"><strong>29.97%</strong> lower net fabric consumption in a 10-piece prototype example</p>
       <p class="project-card-links">
         <a href="{{ '/projects/zero-waste-fashion/' | relative_url }}">Details</a>
+        {% include resource_links.liquid key="fashion-production-midterm" class="resource-link" %}
       </p>
     </article>
   </div>

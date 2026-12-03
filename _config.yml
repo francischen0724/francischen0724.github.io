@@ -60,7 +60,7 @@ al_folio:
     allow_remote_loader: true
   features:
     cv:
-      enabled: true
+      enabled: false
     distill:
       enabled: true
   compat:
@@ -239,6 +239,9 @@ exclude:
   - requirements.txt
   - test/
   - output/
+  - assets/json/resume.json
+  - assets/rendercv/
+  - assets/pdf/example_pdf.pdf
 keep_files:
   - CNAME
   - .nojekyll
@@ -388,7 +391,6 @@ filtered_bibtex_keywords:
     blog,
     code,
     dimensions,
-    eprint,
     google_scholar_id,
     hal,
     html,
@@ -397,6 +399,7 @@ filtered_bibtex_keywords:
     pmid,
     poster,
     preview,
+    preview_alt,
     selected,
     slides,
     supp,
@@ -683,9 +686,7 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+jekyll_get_json: []
 
 jsonresume:
   - basics

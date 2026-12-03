@@ -11,40 +11,37 @@ toc:
 
 <ul class="project-badges" aria-label="Project status">
   <li>WACV 2027</li>
-  <li>Research lead · co-first author</li>
+  <li>Research lead �� co-first author</li>
   <li>Agentic AI</li>
 </ul>
 
 RadOncGym tests when an LLM agent can rely on fast feedback and when it should request a full radiotherapy planning solve.
 
 <div class="portfolio-actions">
-  <a class="portfolio-action portfolio-action-primary" href="{{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}" target="_blank" rel="noopener">RadOncGym paper (PDF)</a>
-  <a class="portfolio-action" href="https://github.com/miaot-usc/RadOncGym" target="_blank" rel="noopener">Code</a>
+  {% include resource_links.liquid key="chen2026radoncgym" class="portfolio-action" primary_pdf=true %}
 </div>
 
 ## Key results
 
 <div class="project-metrics">
   <div class="project-metric">
-    <p class="project-metric-label">Mean clinical-criterion violation</p>
-    <p class="project-metric-value">0.6131 Gy</p>
-    <p class="project-metric-delta">reduction vs. fixed-weight plan</p>
+    <p class="project-metric-label">Full evaluations</p>
+    <p class="project-metric-value">81% fewer</p>
+    <p class="project-metric-delta">under matched compute budgets</p>
   </div>
   <div class="project-metric">
-    <p class="project-metric-label">Normalized runtime vs. 16-solve variants</p>
-    <p class="project-metric-value">75.0–77.6%</p>
-    <p class="project-metric-delta">less, while remaining competitive</p>
+    <p class="project-metric-label">Objective gains</p>
+    <p class="project-metric-value">95%</p>
+    <p class="project-metric-delta">retained</p>
   </div>
   <div class="project-metric">
     <p class="project-metric-label">Evaluation scale</p>
     <p class="project-metric-value">600</p>
-    <p class="project-metric-delta">patient–prediction contexts</p>
+    <p class="project-metric-delta">patient-prediction contexts</p>
   </div>
 </div>
 
-Across **600 patient–prediction contexts**, the GPT-5.6 Sol agent used a budget of **three full solves in up to 16 turns** and reduced mean clinical-criterion violation by **0.6131 Gy** relative to a fixed-weight plan with all 12 weights set to 1.
-
-It outperformed all evaluated non-agent weight-tuning methods at the same solve budget. Against their **16-solve variants**, it remained competitive with **75.0–77.6% less normalized runtime**.
+Benchmarked **three frontier LLMs and one locally deployed open-source LLM** against optimization baselines across **600 contexts**, reducing full evaluations by **81%** while retaining **95% of objective gains** under matched compute budgets.
 
 **Role:** Research lead and co-first author, Lab for ML, Health and Biomedicine, USC.<br>
 **Status:** Accepted to **WACV 2027**.<br>
@@ -69,19 +66,15 @@ The evaluation framework compares **nine memory-role configurations**: three mem
 
 ## Evaluation details {#evaluation-and-results}
 
-The camera-ready benchmark covers **60 OpenKBP head-and-neck patients**, each paired with **10 dose predictions**, for **600 patient-prediction contexts** per configuration. It compares LLM agents with numerical weight-tuning methods under explicit solve and turn budgets.
+The evaluation compares **three frontier LLMs and one locally deployed open-source LLM** against optimization baselines across **600 contexts**. Standardized interfaces, automated experiment orchestration, trajectory logging, and end-to-end evaluation support the comparison.
 
-Under a **16-turn horizon and a three-solve budget**, the GPT-5.6 Sol agent with criterion-response contrast memory and a candidate-critic role improves over the context-matched plan with all 12 weights fixed at 1:
+| Measure          | Result       |
+| ---------------- | ------------ |
+| Full evaluations | 81% fewer    |
+| Objective gains  | 95% retained |
+| Evaluation scale | 600 contexts |
 
-| Measure                           |         Improvement |
-| --------------------------------- | ------------------: |
-| Mean clinical-criterion violation | 0.6131 Gy reduction |
-| DVH score                         | 0.5986 Gy reduction |
-| Dose score                        | 0.2204 Gy reduction |
-
-The all-ones reference solve is excluded from the optimization solve budget.
-
-The study also compares **nine memory and role configurations**. No configuration is best on every endpoint, and the paired comparisons do not establish a robust advantage for the critic role. The surrogate supplies screening feedback; final candidate selection uses successful full solves. See the [camera-ready paper]({{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}) for the full protocol and results.
+These results use matched compute budgets. See the [paper](https://arxiv.org/abs/2611.33821) for the experimental protocol and additional analyses.
 
 ## My contribution
 
@@ -99,4 +92,4 @@ I led the environment and evaluation framework: modular action/state interfaces,
   <li>Reproducible evaluation pipelines</li>
 </ul>
 
-[Camera-ready PDF]({{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}) · [Code](https://github.com/miaot-usc/RadOncGym) · [All projects]({{ '/projects/' | relative_url }})
+[All projects]({{ '/projects/' | relative_url }})
