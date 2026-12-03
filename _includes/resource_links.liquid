@@ -21,16 +21,8 @@
   <a class="{{ resource_class }}" href="{{ resource.arxiv }}" target="_blank" rel="noopener">arXiv</a>
 {% endif %}
 {% if resource.code %}
-  <a
-    class="{{ resource_class }}"
-    href="{{ resource.code }}"
-    target="_blank"
-    rel="noopener"
-    {% if resource.code_private %}
-      title="Private repository. GitHub repository access is required."
-      aria-label="Code (private): GitHub repository access is required"
-    {% endif %}
-  >
-    {% if resource.code_private %}Code (private){% else %}Code{% endif %}
-  </a>
+  <a class="{{ resource_class }}" href="{{ resource.code }}" target="_blank" rel="noopener">Code</a>
+{% endif %}
+{% if resource.demo %}
+  <a class="{{ resource_class }}" href="{{ resource.demo }}" target="_blank" rel="noopener">Demo</a>
 {% endif %}

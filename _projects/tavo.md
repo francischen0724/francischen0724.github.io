@@ -23,20 +23,22 @@ TAVO learns which labeled source cases to use for each target center and trainin
 
 ## Key results
 
-At a **12% source-data budget**, TAVO outperformed fixed-selector and domain-adaptation baselines by **1.9 and 2.2 Dice points**, respectively.
+With a budget of **150 source cases**, TAVO improved target-averaged Dice over the strongest fixed selector on both benchmarks.
 
 <div class="project-metrics">
   <div class="project-metric">
-    <p class="project-metric-label">Fixed-selector baseline</p>
-    <p class="project-metric-value">+1.9</p>
-    <p class="project-metric-delta">Dice points</p>
+    <p class="project-metric-label">BraTS 2021 · macro Dice</p>
+    <p class="project-metric-value">77.9%</p>
+    <p class="project-metric-delta">+1.0 points</p>
   </div>
   <div class="project-metric">
-    <p class="project-metric-label">Domain-adaptation baseline</p>
-    <p class="project-metric-value">+2.2</p>
-    <p class="project-metric-delta">Dice points</p>
+    <p class="project-metric-label">MAMA-MIA · foreground Dice</p>
+    <p class="project-metric-value">71.4%</p>
+    <p class="project-metric-delta">+1.9 points</p>
   </div>
 </div>
+
+Against the strongest budget-matched adaptation baselines, TAVO gains **1.0 Dice point on BraTS 2021** and **2.2 on MAMA-MIA**.
 
 **Role:** Co-first author, USC; advisor: [Prof. Ruishan Liu](https://viterbi-web.usc.edu/~ruishanl/).<br>
 **Status:** Accepted to **WACV 2027**.<br>

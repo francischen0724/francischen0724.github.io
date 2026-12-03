@@ -32,7 +32,7 @@ nav_order: 2
     {% for manuscript in site.data.manuscripts %}
     <li>
       <div class="row">
-        <div class="col col-sm-2 abbr">
+        <div class="col col-sm-2 abbr{% if site.data.figure_sources[manuscript.preview] %} manuscript-figure{% endif %}">
           <abbr class="badge rounded w-100">{{ manuscript.type | escape }}</abbr>
           {% if manuscript.preview %}
             {% assign preview_path = manuscript.preview | prepend: '/assets/img/publication_preview/' %}

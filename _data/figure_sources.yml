@@ -29,3 +29,8 @@ zero-waste-fashion.png:
   page: 6
   figure: Figure 3
   crop: [96, 72, 502, 187]
+online-linear-optimization-survey.png:
+  pdf: /assets/pdf/manuscripts/online-linear-optimization-survey.pdf
+  page: 1
+  figure: Title and authors
+  crop: [78.5, 56.5, 554, 224.5]

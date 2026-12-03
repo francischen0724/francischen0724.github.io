@@ -43,6 +43,8 @@
     "authors": ["Xiwen Chen", "Xinjie Chen", "Shupeng Cheng"],
     "status": "CSCI 659 Online Optimization · Literature review",
     "note": "A survey of the work by Gatmiry, Schneider, and Jegelka on optimal regularizers for online linear optimization.",
-    "pdf": "/assets/pdf/manuscripts/online-linear-optimization-survey.pdf"
+    "pdf": "/assets/pdf/manuscripts/online-linear-optimization-survey.pdf",
+    "preview": "online-linear-optimization-survey.png",
+    "preview_alt": "Title page of Computing Optimal Regularizers for Online Linear Optimization by Xiwen Chen, Xinjie Chen, and Shupeng Cheng."
   }
 ]

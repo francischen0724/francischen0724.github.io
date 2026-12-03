@@ -646,6 +646,30 @@ footer[role="contentinfo"] .container {
     box-shadow: none !important;
   }
 
+  .manuscript-figure picture {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+    box-sizing: border-box;
+    width: min(100%, 14rem);
+    aspect-ratio: 16 / 9;
+    margin-top: 0.75rem;
+    padding: 0.25rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    background: #fff;
+  }
+
+  .manuscript-figure img.preview {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
   .title {
     font-weight: 600;
     line-height: 1.4;
