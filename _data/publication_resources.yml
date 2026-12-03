@@ -1,0 +1,33 @@
+chen2026radoncgym:
+  bib: /assets/bib/radoncgym.bib
+  pdf: /assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf
+  arxiv: https://arxiv.org/abs/2611.33821
+  code: https://github.com/miaot-usc/RadOncGym
+
+chen2026tavo:
+  bib: /assets/bib/tavo.bib
+  pdf: /assets/pdf/TAVO_WACV_2027_Camera_Ready.pdf
+  arxiv: https://arxiv.org/abs/2611.36876
+  code: https://github.com/francischen0724/TAVO
+
+chen2026tac:
+  bib: /assets/bib/tac.bib
+  pdf: /assets/pdf/TAC_Preprint.pdf
+  arxiv: https://arxiv.org/abs/2611.36880
+  code: https://github.com/francischen0724/TAC
+  code_private: true
+
+coupledDataCuration2026:
+  bib: /assets/bib/data4vfm.bib
+  pdf: /assets/pdf/Data4VFM_TAC.pdf
+  code: https://github.com/francischen0724/TAC
+  code_private: true
+
+smarterMedicine:
+  pdf: /assets/pdf/manuscripts/ai-radiation-medicine-chapter.pdf
+hou2022stroke:
+  pdf: /assets/pdf/JIFS_2022_Stroke.pdf
+
+americanBestLife:
+  code: https://github.com/francischen0724/personalized-supplement
+  demo: https://abl-demo.3-141-212-230.sslip.io/

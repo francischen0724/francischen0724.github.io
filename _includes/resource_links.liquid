@@ -1,0 +1,28 @@
+{% assign resource = site.data.publication_resources[include.key] %}
+{% unless resource %}
+  {% assign resource = site.data.manuscripts | where: 'id', include.key | first %}
+{% endunless %}
+{% assign resource_class = include.class | default: 'btn btn-sm z-depth-0' %}
+{% if include.bib_toggle %}
+  <a class="bibtex {{ resource_class }}" role="button">Bib</a>
+{% elsif resource.bib %}
+  <a class="{{ resource_class }}" href="{{ resource.bib | relative_url }}" target="_blank" rel="noopener" title="Download BibTeX citation">Bib</a>
+{% endif %}
+{% if resource.pdf %}
+  <a
+    class="{{ resource_class }}{% if include.primary_pdf %} portfolio-action-primary{% endif %}"
+    href="{{ resource.pdf | relative_url }}"
+    target="_blank"
+    rel="noopener"
+    >PDF</a
+  >
+{% endif %}
+{% if resource.arxiv %}
+  <a class="{{ resource_class }}" href="{{ resource.arxiv }}" target="_blank" rel="noopener">arXiv</a>
+{% endif %}
+{% if resource.code %}
+  <a class="{{ resource_class }}" href="{{ resource.code }}" target="_blank" rel="noopener">Code</a>
+{% endif %}
+{% if resource.demo %}
+  <a class="{{ resource_class }}" href="{{ resource.demo }}" target="_blank" rel="noopener">Demo</a>
+{% endif %}

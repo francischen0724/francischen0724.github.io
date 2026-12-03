@@ -75,8 +75,7 @@ Previously, I applied data-curation ideas to speech ML pipelines at [**2 Cube Gl
       <p class="project-card-tag">Agentic optimization</p>
       <p class="project-card-metric"><strong>81%</strong> fewer full evaluations, retaining 95% of optimization gains</p>
       <p class="project-card-links">
-        <a href="{{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}" target="_blank" rel="noopener">Paper</a>
-        <a href="https://github.com/miaot-usc/RadOncGym" target="_blank" rel="noopener">Code</a>
+        {% include resource_links.liquid key="chen2026radoncgym" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
@@ -85,17 +84,16 @@ Previously, I applied data-curation ideas to speech ML pipelines at [**2 Cube Gl
       <p class="project-card-tag">Source-data curation</p>
       <p class="project-card-metric"><strong>12%</strong> of source data, outperforming the strongest fixed-selection baseline</p>
       <p class="project-card-links">
-        <a href="{{ '/assets/pdf/TAVO_WACV_2027_Camera_Ready.pdf' | relative_url }}" target="_blank" rel="noopener">Paper</a>
-        <a href="https://github.com/francischen0724/TAVO" target="_blank" rel="noopener">Code</a>
+        {% include resource_links.liquid key="chen2026tavo" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
       <span class="card-badge card-badge-muted">Under review · CVPR 2027</span>
       <h3><a href="{{ '/projects/tac/' | relative_url }}">TAC</a></h3>
       <p class="project-card-tag">Label and source selection</p>
-      <p class="project-card-metric"><strong>+1.8</strong> Dice points on BraTS 2021 over the strongest matched-budget baseline</p>
+      <p class="project-card-metric"><strong>+1.5</strong> Dice points over the strongest baseline at a 12% source-data budget</p>
       <p class="project-card-links">
-        <a href="{{ '/assets/pdf/TAC_Preprint.pdf' | relative_url }}">Preprint</a>
+        {% include resource_links.liquid key="chen2026tac" class="resource-link" %}
       </p>
     </article>
   </div>

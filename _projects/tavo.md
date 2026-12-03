@@ -18,8 +18,7 @@ toc:
 TAVO learns which labeled source cases to use for each target center and training budget.
 
 <div class="portfolio-actions">
-  <a class="portfolio-action portfolio-action-primary" href="{{ '/assets/pdf/TAVO_WACV_2027_Camera_Ready.pdf' | relative_url }}" target="_blank" rel="noopener">TAVO paper (PDF)</a>
-  <a class="portfolio-action" href="https://github.com/francischen0724/TAVO" target="_blank" rel="noopener">Code</a>
+  {% include resource_links.liquid key="chen2026tavo" class="portfolio-action" primary_pdf=true %}
 </div>
 
 ## Key results
@@ -83,4 +82,4 @@ The source budget applies to candidate and final training; the one-time warm-up 
   <li>Linux/Slurm</li>
 </ul>
 
-[Camera-ready PDF]({{ '/assets/pdf/TAVO_WACV_2027_Camera_Ready.pdf' | relative_url }}) · [Code](https://github.com/francischen0724/TAVO) · [All projects]({{ '/projects/' | relative_url }})
+[All projects]({{ '/projects/' | relative_url }})

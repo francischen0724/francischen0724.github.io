@@ -23,6 +23,7 @@ I build AI platforms and study how intelligent systems should allocate training 
       <p class="project-card-metric"><strong>43% → 78%</strong> completion rate in a 1,000-participant A/B test</p>
       <p class="project-card-links">
         <a href="{{ '/projects/eguoo-wellness/' | relative_url }}">Details</a>
+        {% include resource_links.liquid key="americanBestLife" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
@@ -60,11 +61,10 @@ I build AI platforms and study how intelligent systems should allocate training 
       </div>
       <h3><a href="{{ '/projects/radonc-gym/' | relative_url }}">RadOncGym</a></h3>
       <p class="project-card-tag">Studying how agents allocate expensive evaluations under a fixed computation budget.</p>
-      <p class="project-card-metric"><strong>75.0–77.6%</strong> lower normalized runtime than 16-solve baselines, at a three-solve budget</p>
+      <p class="project-card-metric"><strong>81%</strong> fewer full evaluations while retaining 95% of objective gains</p>
       <p class="project-card-links">
         <a href="{{ '/projects/radonc-gym/' | relative_url }}">Details</a>
-        <a href="{{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}">PDF</a>
-        <a href="https://github.com/miaot-usc/RadOncGym" target="_blank" rel="noopener">Code</a>
+        {% include resource_links.liquid key="chen2026radoncgym" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
@@ -74,11 +74,10 @@ I build AI platforms and study how intelligent systems should allocate training 
       </div>
       <h3><a href="{{ '/projects/tavo/' | relative_url }}">TAVO</a></h3>
       <p class="project-card-tag">Learning which training examples are useful for a target domain under a fixed data budget.</p>
-      <p class="project-card-metric"><strong>+1.0 / +1.9</strong> Dice points over the strongest fixed selector on BraTS 2021 / MAMA-MIA</p>
+      <p class="project-card-metric"><strong>+1.9 / +2.2</strong> Dice points over fixed-selector / domain-adaptation baselines at a 12% source-data budget</p>
       <p class="project-card-links">
         <a href="{{ '/projects/tavo/' | relative_url }}">Details</a>
-        <a href="{{ '/assets/pdf/TAVO_WACV_2027_Camera_Ready.pdf' | relative_url }}">PDF</a>
-        <a href="https://github.com/francischen0724/TAVO" target="_blank" rel="noopener">Code</a>
+        {% include resource_links.liquid key="chen2026tavo" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
@@ -88,10 +87,10 @@ I build AI platforms and study how intelligent systems should allocate training 
       </div>
       <h3><a href="{{ '/projects/tac/' | relative_url }}">TAC</a></h3>
       <p class="project-card-tag">Target-Anchored Coverage for cross-center medical image segmentation.</p>
-      <p class="project-card-metric"><strong>+1.8 / +1.9</strong> Dice points over the strongest matched-budget baselines on BraTS 2021 / MAMA-MIA</p>
+      <p class="project-card-metric"><strong>+1.5 / +4.1</strong> Dice points over the strongest baseline / full-source training at a 12% source-data budget</p>
       <p class="project-card-links">
         <a href="{{ '/projects/tac/' | relative_url }}">Details</a>
-        <a href="{{ '/assets/pdf/TAC_Preprint.pdf' | relative_url }}">PDF</a>
+        {% include resource_links.liquid key="chen2026tac" class="resource-link" %}
       </p>
     </article>
   </div>
@@ -109,6 +108,7 @@ I build AI platforms and study how intelligent systems should allocate training 
       <p class="project-card-metric"><strong>+7.34 pts</strong> ScienceQA accuracy over the base student (46.20% → 53.54%)</p>
       <p class="project-card-links">
         <a href="{{ '/projects/vlm-distillation/' | relative_url }}">Details</a>
+        {% include resource_links.liquid key="svrd" class="resource-link" %}
       </p>
     </article>
     <article class="project-card">
@@ -120,6 +120,7 @@ I build AI platforms and study how intelligent systems should allocate training 
       <p class="project-card-metric"><strong>29.97%</strong> lower net fabric consumption in a 10-piece prototype example</p>
       <p class="project-card-links">
         <a href="{{ '/projects/zero-waste-fashion/' | relative_url }}">Details</a>
+        {% include resource_links.liquid key="fashion-production-midterm" class="resource-link" %}
       </p>
     </article>
   </div>

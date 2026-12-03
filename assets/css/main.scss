@@ -295,6 +295,7 @@ html[data-theme="dark"] .home-status-dot {
   position: relative;
   z-index: 1;
   display: flex;
+  flex-wrap: wrap;
   gap: 1rem;
   margin: auto 0 0;
   padding-top: 0.25rem;
@@ -645,6 +646,30 @@ footer[role="contentinfo"] .container {
     box-shadow: none !important;
   }
 
+  .manuscript-figure picture {
+    display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+    box-sizing: border-box;
+    width: min(100%, 14rem);
+    aspect-ratio: 16 / 9;
+    margin-top: 0.75rem;
+    padding: 0.25rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    background: #fff;
+  }
+
+  .manuscript-figure img.preview {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
   .title {
     font-weight: 600;
     line-height: 1.4;
@@ -691,8 +716,12 @@ footer[role="contentinfo"] .container {
       content: "\f1c1";
     }
 
-    a[href*="github.com"] {
+    a[href*="arxiv.org/abs/"] {
       order: 3;
+    }
+
+    a[href*="github.com"] {
+      order: 4;
     }
 
     a[href*="github.com"]::before {
@@ -702,19 +731,13 @@ footer[role="contentinfo"] .container {
     }
 
     a[href*="doi.org"] {
-      order: 4;
+      order: 5;
     }
 
     a[href*="doi.org"]::before {
       content: "\f0c1";
     }
 
-    // Placeholders, greyed out until the real files and repositories are added.
-    a[href$="JIFS_2022_Stroke_Recognition.pdf"] {
-      opacity: 0.4;
-      cursor: not-allowed;
-      pointer-events: none;
-    }
   }
 }
 
@@ -724,15 +747,6 @@ footer[role="contentinfo"] .container {
   display: none;
 }
 
-.publications #chen2026tac .links,
-.publications #coupledDataCuration2026 .links {
-  a.bibtex,
-  a[href*="github.com"] {
-    opacity: 0.4;
-    cursor: not-allowed;
-    pointer-events: none;
-  }
-}
 
 .pub-manuscripts-section {
   margin-top: 2.5rem;

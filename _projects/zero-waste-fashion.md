@@ -84,4 +84,8 @@ The repository also includes an experimental Gym environment and Stable-Baseline
   <li>Gym and Stable-Baselines3 for the RL exploration</li>
 </ul>
 
-[Repository (private; access required)](https://github.com/faraaz-usc/ZeroWasteFashionAI) · [All projects]({{ '/projects/' | relative_url }})
+<div class="portfolio-actions">
+{% include resource_links.liquid key="fashion-production-midterm" class="portfolio-action" primary_pdf=true %}
+</div>
+
+[All projects]({{ '/projects/' | relative_url }})

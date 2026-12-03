@@ -40,6 +40,10 @@ At American Best Life Inc., I owned development from the initial implementation 
   </div>
 </div>
 
+<div class="portfolio-actions">
+  {% include resource_links.liquid key="americanBestLife" class="portfolio-action" %}
+</div>
+
 ## The system
 
 The platform uses **Next.js, FastAPI, and PostgreSQL**, deployed on **AWS with Terraform**. A stateful **LangGraph agent** combines three capabilities:

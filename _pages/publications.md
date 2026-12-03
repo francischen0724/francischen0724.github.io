@@ -32,8 +32,12 @@ nav_order: 2
     {% for manuscript in site.data.manuscripts %}
     <li>
       <div class="row">
-        <div class="col col-sm-2 abbr">
+        <div class="col col-sm-2 abbr{% if site.data.figure_sources[manuscript.preview] %} manuscript-figure{% endif %}">
           <abbr class="badge rounded w-100">{{ manuscript.type | escape }}</abbr>
+          {% if manuscript.preview %}
+            {% assign preview_path = manuscript.preview | prepend: '/assets/img/publication_preview/' %}
+            {% include figure.liquid path=preview_path alt=manuscript.preview_alt sizes="200px" class="preview z-depth-1 rounded" loading="lazy" zoomable=true avoid_scaling=true %}
+          {% endif %}
         </div>
         <div id="{{ manuscript.id }}" class="col-sm-8">
           <div class="title">{{ manuscript.title | escape }}</div>
@@ -48,12 +52,7 @@ nav_order: 2
           <div class="periodical"><em>{{ manuscript.status | escape }}</em></div>
           {% if manuscript.note %}<div class="periodical">{{ manuscript.note | escape }}</div>{% endif %}
           <div class="links">
-            <a href="{{ manuscript.pdf | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" aria-label="Read PDF: {{ manuscript.title | escape }}"> PDF
-            </a>
-            {% if manuscript.code %}
-            <a href="{{ manuscript.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" aria-label="GitHub repository: {{ manuscript.title | escape }}{% if manuscript.code_private %} (access required){% endif %}"> {% if manuscript.code_private %}Code (private){% else %}Code{% endif %}
-            </a>
-            {% endif %}
+            {% include resource_links.liquid key=manuscript.id %}
           </div>
         </div>
       </div>

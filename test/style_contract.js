@@ -61,7 +61,22 @@ if (/gem 'al_math',\s*:git =>/.test(gemfile)) {
   failures.push("`Gemfile` must not use git-branch pin for `al_math`; use released gem version.");
 }
 
-for (const forbiddenPath of ["_includes", "_layouts", "_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
+// This site intentionally overrides the publication template and shares its resource links.
+const siteTemplates = {
+  _includes: ["resource_links.liquid"],
+  _layouts: ["bib.liquid"],
+};
+for (const [directory, allowedFiles] of Object.entries(siteTemplates)) {
+  if (!exists(directory)) continue;
+  for (const filename of fs.readdirSync(path.join(root, directory))) {
+    if (!allowedFiles.includes(filename)) failures.push(`Unreviewed local template: ${directory}/${filename}`);
+  }
+}
+if (exists("_layouts/bib.liquid") && (!exists(".al-folio-overrides.yml") || !read(".al-folio-overrides.yml").includes("_layouts/bib.liquid:"))) {
+  failures.push("The publication layout override must be registered in .al-folio-overrides.yml.");
+}
+
+for (const forbiddenPath of ["_sass", "_scripts", "assets/tailwind", "tailwind.config.js", "assets/webfonts"]) {
   if (exists(forbiddenPath)) {
     failures.push(`Starter must not own core component path \`${forbiddenPath}\`; move ownership to the corresponding gem.`);
   }

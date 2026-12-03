@@ -50,7 +50,7 @@ Advisor: [Prof. Ruishan Liu](https://viterbi-web.usc.edu/~ruishanl/)
 
 - Led development of **RadOncGym**, a Gymnasium-based framework for radiotherapy dose-mimicking optimization, integrating a Gurobi-backed simulator with **12 objective-weight variables**, multi-fidelity feedback, and budget-aware execution.
 - Built standardized agent and optimizer interfaces, automated experiment orchestration, reproducible trajectory logging, and end-to-end evaluation across **600 patient-prediction contexts**.
-- Co-first author of the **WACV 2027 accepted** paper. The camera-ready evaluation compares LLM agents with numerical optimizers and examines nine memory and role configurations.
+- Co-first author of the **WACV 2027 accepted** paper. Benchmarked three frontier LLMs and one locally deployed open-source LLM against optimization baselines, reducing full evaluations by **81%** while retaining **95% of objective gains** under matched compute budgets.
 
 [RadOncGym: paper, code, and results]({{ '/projects/radonc-gym/' | relative_url }})
 {: .xp-links}

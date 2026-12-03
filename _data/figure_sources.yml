@@ -1,0 +1,36 @@
+# Crops are PDF coordinates in points: left, top, right, bottom.
+jifs.png:
+  pdf: /assets/pdf/JIFS_2022_Stroke.pdf
+  page: 4
+  figure: Figure 3
+  crop: [283, 71, 496, 264]
+data4vfm.png:
+  pdf: /assets/pdf/Data4VFM_TAC.pdf
+  page: 2
+  figure: Figure 1
+  crop: [58, 72, 554, 184]
+book-chapter.png:
+  pdf: /assets/pdf/manuscripts/ai-radiation-medicine-chapter.pdf
+  page: 9
+  figure: Figure 6
+  crop: [145, 104, 478, 391]
+svrd.png:
+  pdf: /assets/pdf/manuscripts/svrd.pdf
+  page: 4
+  figure: Figure 2
+  crop: [91, 84, 503, 245]
+compact-vit.png:
+  pdf: /assets/pdf/manuscripts/compact-vision-transformer.pdf
+  page: 2
+  figure: Figure 1
+  crop: [108, 485, 505, 623]
+zero-waste-fashion.png:
+  pdf: /assets/pdf/manuscripts/fashion-production-midterm.pdf
+  page: 6
+  figure: Figure 3
+  crop: [96, 72, 502, 187]
+online-linear-optimization-survey.png:
+  pdf: /assets/pdf/manuscripts/online-linear-optimization-survey.pdf
+  page: 1
+  figure: Title and authors
+  crop: [78.5, 56.5, 554, 224.5]

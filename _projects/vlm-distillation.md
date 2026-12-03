@@ -54,7 +54,7 @@ The report describes training on **2,000 examples** using a single **A100 80GB G
 
 ## Evaluation and results
 
-Table 1 of the [project report](https://github.com/yqlu1015/vllm_distillation/blob/main/svrd.pdf) reports the following results on the image-containing ScienceQA test subset:
+Table 1 of the [project report]({{ '/assets/pdf/manuscripts/svrd.pdf' | relative_url }}) reports the following results on the image-containing ScienceQA test subset:
 
 | Model               | Parameters | Accuracy | Reported test-run inference time |
 | ------------------- | ---------: | -------: | -------------------------------: |
@@ -79,4 +79,8 @@ The report documents cases where the generated rationale identifies the correct 
   <li>Moondream</li>
 </ul>
 
-[Code](https://github.com/yqlu1015/vllm_distillation) · [Project report](https://github.com/yqlu1015/vllm_distillation/blob/main/svrd.pdf) · [All projects]({{ '/projects/' | relative_url }})
+<div class="portfolio-actions">
+{% include resource_links.liquid key="svrd" class="portfolio-action" primary_pdf=true %}
+</div>
+
+[All projects]({{ '/projects/' | relative_url }})

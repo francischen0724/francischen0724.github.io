@@ -7,7 +7,9 @@
     "status": "Research project manuscript",
     "pdf": "/assets/pdf/manuscripts/svrd.pdf",
     "code": "https://github.com/yqlu1015/vllm_distillation",
-    "code_private": false
+    "code_private": false,
+    "preview": "svrd.png",
+    "preview_alt": "Teacher-to-student structured reasoning distillation during training and inference."
   },
   {
     "id": "compact-vision-transformer",
@@ -18,7 +20,9 @@
     "note": "Equal contribution.",
     "pdf": "/assets/pdf/manuscripts/compact-vision-transformer.pdf",
     "code": "https://github.com/francischen0724/Image-classification-by-CVT-based-on-Vit-from-scratch",
-    "code_private": true
+    "code_private": true,
+    "preview": "compact-vit.png",
+    "preview_alt": "Comparison of c-ViT and mc-ViT architectures, including sequence pooling."
   },
   {
     "id": "fashion-production-midterm",
@@ -28,7 +32,9 @@
     "status": "Course project manuscript",
     "pdf": "/assets/pdf/manuscripts/fashion-production-midterm.pdf",
     "code": "https://github.com/faraaz-usc/ZeroWasteFashionAI",
-    "code_private": true
+    "code_private": true,
+    "preview": "zero-waste-fashion.png",
+    "preview_alt": "Original garment sketch and two sketch-to-vector conversion results."
   },
   {
     "id": "online-linear-optimization-survey",
@@ -37,6 +43,8 @@
     "authors": ["Xiwen Chen", "Xinjie Chen", "Shupeng Cheng"],
     "status": "CSCI 659 Online Optimization · Literature review",
     "note": "A survey of the work by Gatmiry, Schneider, and Jegelka on optimal regularizers for online linear optimization.",
-    "pdf": "/assets/pdf/manuscripts/online-linear-optimization-survey.pdf"
+    "pdf": "/assets/pdf/manuscripts/online-linear-optimization-survey.pdf",
+    "preview": "online-linear-optimization-survey.png",
+    "preview_alt": "Title page of Computing Optimal Regularizers for Online Linear Optimization by Xiwen Chen, Xinjie Chen, and Shupeng Cheng."
   }
 ]

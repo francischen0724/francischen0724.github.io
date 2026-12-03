@@ -18,8 +18,7 @@ toc:
 TAC uses acquired target masks to guide source selection and supervise segmentation.
 
 <div class="portfolio-actions">
-  <a class="portfolio-action portfolio-action-primary" href="{{ '/assets/pdf/TAC_Preprint.pdf' | relative_url }}">TAC preprint (PDF)</a>
-  <a class="portfolio-action" href="{{ '/assets/pdf/Data4VFM_TAC.pdf' | relative_url }}">Data4VFM PDF</a>
+  {% include resource_links.liquid key="chen2026tac" class="portfolio-action" primary_pdf=true %}
 </div>
 
 ## Key results {#results}
@@ -65,6 +64,10 @@ TAC complements [TAVO]({{ '/projects/tavo/' | relative_url }}): TAVO uses a fixe
 TAC uses predictions from a full-source warm-up checkpoint to select target cases for annotation. It clusters candidates using weights based on foreground-aware uncertainty, local prediction inconsistency, and prediction stability. It then estimates source reliability using distributional similarity to the acquired target cases, gradient agreement, and prototype compatibility. The last two signals use the acquired masks. Reliability-weighted coverage selects a source subset for final training alongside the annotated target cases. TAC preserves the downstream segmentation architecture, supervised loss, and inference procedure.
 
 ## Coupled data curation
+
+<div class="portfolio-actions">
+  {% include resource_links.liquid key="coupledDataCuration2026" class="portfolio-action" %}
+</div>
 
 _What to Label, What to Train On: Coupled Data Curation for Cross-Domain Medical Segmentation_ is a companion manuscript submitted to the Data4VFM Workshop at WACV 2027. It examines how target acquisition and source selection interact. On BraTS 2021 at the same 10-target and 150-source budgets, replacing random acquisition with TAC acquisition lowers mean Dice by 0.61 points with random source selection and raises it by 2.20 points with TAC source selection.
 

@@ -18,8 +18,7 @@ toc:
 RadOncGym tests when an LLM agent can rely on fast feedback and when it should request a full radiotherapy planning solve.
 
 <div class="portfolio-actions">
-  <a class="portfolio-action portfolio-action-primary" href="{{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}" target="_blank" rel="noopener">RadOncGym paper (PDF)</a>
-  <a class="portfolio-action" href="https://github.com/miaot-usc/RadOncGym" target="_blank" rel="noopener">Code</a>
+  {% include resource_links.liquid key="chen2026radoncgym" class="portfolio-action" primary_pdf=true %}
 </div>
 
 ## Key results
@@ -99,4 +98,4 @@ I led the environment and evaluation framework: modular action/state interfaces,
   <li>Reproducible evaluation pipelines</li>
 </ul>
 
-[Camera-ready PDF]({{ '/assets/pdf/RadOncGym_WACV_2027_Camera_Ready.pdf' | relative_url }}) · [Code](https://github.com/miaot-usc/RadOncGym) · [All projects]({{ '/projects/' | relative_url }})
+[All projects]({{ '/projects/' | relative_url }})
