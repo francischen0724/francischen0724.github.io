@@ -31,7 +31,7 @@ latest_posts:
     </p>
 
     <div class="portfolio-actions home-intro-actions">
-      <a class="portfolio-action portfolio-action-primary" href="{{ site.data.socials.cv_pdf | relative_url }}" download="Xiwen_Chen_CV.pdf">Download CV</a>
+      <a class="portfolio-action portfolio-action-primary" href="{{ site.data.socials.cv_pdf | relative_url }}" download="{{ site.title | replace: ' ', '_' }}_CV.pdf">Download CV</a>
       <a class="portfolio-action" href="mailto:{{ site.data.socials.email }}">Email <i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
       <a class="portfolio-action" href="https://github.com/{{ site.data.socials.github_username }}" target="_blank" rel="noopener">GitHub <i class="fa-brands fa-github" aria-hidden="true"></i></a>
       <a class="portfolio-action" href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" target="_blank" rel="noopener">LinkedIn <i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
@@ -43,7 +43,7 @@ latest_posts:
   <figure class="home-intro-portrait">
     <img
       src="{{ '/assets/img/profile.jpg' | relative_url }}"
-      alt="Xiwen Chen"
+      alt="{{ site.title | escape }}"
       class="rounded"
       width="1279"
       height="1920"

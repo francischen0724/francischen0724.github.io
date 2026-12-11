@@ -45,7 +45,7 @@ nav_order: 2
           <div class="author">
             {%- for author in manuscript.authors -%}
               {%- unless forloop.first -%}, {% endunless -%}
-              {%- if author == 'Xiwen Chen' -%}<em>{{ author }}</em>{%- else -%}{{ author | escape }}{%- endif -%}
+              {%- if author == site.title or author == 'Xiwen Chen' -%}<em>{{ author | escape }}</em>{%- else -%}{{ author | escape }}{%- endif -%}
             {%- endfor -%}
           </div>
           {% endif %}

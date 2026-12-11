@@ -2,19 +2,19 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: Xiwen Chen
-first_name: Xiwen
+title: Francis Chen
+first_name: Francis
 middle_name:
 last_name: Chen
 contact_note:
 description: >
-  Xiwen Chen: software engineer and ML researcher building agentic AI systems, full-stack applications, and data-efficient learning methods. Co-first author of RadOncGym and TAVO, accepted to WACV 2027.
+  Francis Chen: software engineer and ML researcher building agentic AI systems, full-stack applications, and data-efficient learning methods. Co-first author of RadOncGym and TAVO, accepted to WACV 2027.
 footer_text: >
   <span class="footer-links"><a href="mailto:xiwenc@usc.edu">Email</a>
   <a href="https://github.com/francischen0724" target="_blank" rel="noopener">GitHub</a>
   <a href="https://www.linkedin.com/in/xiwen-chen-franciscxw" target="_blank" rel="noopener">LinkedIn</a>
   <a href="https://scholar.google.com/citations?user=HDoueCAAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a></span>
-keywords: Xiwen Chen, machine learning, software engineering, agentic AI, full-stack, LangGraph, RAG, data-centric ML, evaluation, American Best Life Inc., RadOncGym, TAVO, TAC, WACV 2027
+keywords: Francis Chen, machine learning, software engineering, agentic AI, full-stack, LangGraph, RAG, data-centric ML, evaluation, American Best Life Inc., RadOncGym, TAVO, TAC, WACV 2027
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -345,7 +345,7 @@ display_categories: ["external-services"] # these categories will be displayed o
 
 scholar:
   last_name: [Chen]
-  first_name: [Xiwen, X.]
+  first_name: [Francis, F., Xiwen, X.]
 
   style: apa
   locale: en
