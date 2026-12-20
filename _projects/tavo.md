@@ -19,6 +19,7 @@ TAVO learns which labeled source cases to use for each target center and trainin
 
 <div class="portfolio-actions">
   {% include resource_links.liquid key="chen2026tavo" class="portfolio-action" primary_pdf=true %}
+  <a class="portfolio-action" href="https://francischen0724.github.io/TAVO/" target="_blank" rel="noopener">Project page</a>
 </div>
 
 ## Key results
